@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<menu>
+  <item>
+    <path>civicrm/event/copy-custom</path>
+    <page_callback>CRM_Eventcopy_Page_EventCopy</page_callback>
+    <title>Evenement kopi&#xEB;ren</title>
+    <access_arguments>edit all events</access_arguments>
+  </item>
+  <item>
+    <path>civicrm/event/copy-confirm</path>
+    <page_callback>CRM_Eventcopy_Form_EventCopyConfirm</page_callback>
+    <title>EventCopyConfirm</title>
+    <access_arguments>edit all events</access_arguments>
+  </item>
+</menu>
